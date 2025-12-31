@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Order</title>
+    <!-- Link to the CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Restaurant name header -->
+    <h1>Delicious Bites Restaurant</h1>
+    
+    <!-- Menu section with items, prices, and quantity inputs -->
+    <div class="menu">
+        <h2>Menu</h2>
+        <div class="item">
+            <span>Burger - $10</span>
+            <input type="number" id="burger-qty" min="0" value="0">
+        </div>
+        <div class="item">
+            <span>Pizza - $15</span>
+            <input type="number" id="pizza-qty" min="0" value="0">
+        </div>
+        <div class="item">
+            <span>Salad - $8</span>
+            <input type="number" id="salad-qty" min="0" value="0">
+        </div>
+        <div class="item">
+            <span>Drink - $3</span>
+            <input type="number" id="drink-qty" min="0" value="0">
+        </div>
+    </div>
+    
+    <!-- Total display -->
+    <div class="total">
+        <h3>Total: $<span id="total-price">0</span></h3>
+    </div>
+    
+    <!-- WhatsApp order button -->
+    <button id="order-btn">Order via WhatsApp</button>
+    
+    <!-- Link to the JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>

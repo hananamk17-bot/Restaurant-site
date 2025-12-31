@@ -1,0 +1,43 @@
+/* Basic body styling for centering and font */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 20px;
+}
+
+/* Header styling */
+h1 {
+    color: #333;
+}
+
+/* Menu container styling */
+.menu {
+    margin: 20px auto;
+    max-width: 400px;
+}
+
+/* Individual item styling with flexbox for alignment */
+.item {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+}
+
+/* Total section styling */
+.total {
+    margin: 20px 0;
+}
+
+/* Button styling */
+button {
+    background-color: #25d366; /* WhatsApp green */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #128c7e; /* Darker green on hover */
+}
